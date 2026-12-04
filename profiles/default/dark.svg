@@ -218,14 +218,14 @@
       <rect class="" x="0" y="0" width="504" height="280" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
       
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#27272a">─</tspan><tspan fill="#ffffff"> adidotzip@github </tspan><tspan fill="#27272a">──────────────────────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Uptime: </tspan><tspan fill="#3f3f46">..............................</tspan><tspan fill="#fafafa"> 9 months, 6 days</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Uptime: </tspan><tspan fill="#3f3f46">..............................</tspan><tspan fill="#fafafa"> 9 months, 8 days</tspan></text>
 <text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Languages: </tspan><tspan fill="#3f3f46">.......</tspan><tspan fill="#fafafa"> CSS, HTML, JavaScript, Svelte, Astro</tspan></text>
 <text x="12" y="82" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#27272a">─</tspan><tspan fill="#ffffff"> Contact </tspan><tspan fill="#27272a">───────────────────────────────────────────────</tspan></text>
 <text x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Website: </tspan><tspan fill="#3f3f46">.....................................</tspan><tspan fill="#fafafa"> adi.rest</tspan></text>
 <text x="12" y="118" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. GitHub: </tspan><tspan fill="#3f3f46">..........................</tspan><tspan fill="#fafafa"> github.com/adidotzip</tspan></text>
 <text x="12" y="144" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#27272a">─</tspan><tspan fill="#ffffff"> GitHub Stats </tspan><tspan fill="#27272a">──────────────────────────────────────────</tspan></text>
 <text x="12" y="162" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Repos: </tspan><tspan fill="#3f3f46">................</tspan><tspan fill="#e4e4e7"> 8</tspan><tspan fill="#27272a"> | </tspan><tspan fill="#d4d4d8">. Stars: </tspan><tspan fill="#3f3f46">................</tspan><tspan fill="#e4e4e7"> 4</tspan></text>
-<text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Commits: </tspan><tspan fill="#3f3f46">..........</tspan><tspan fill="#e4e4e7"> 2,405</tspan><tspan fill="#27272a"> | </tspan><tspan fill="#d4d4d8">. Followers: </tspan><tspan fill="#3f3f46">............</tspan><tspan fill="#e4e4e7"> 4</tspan></text>
+<text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#d4d4d8">. Commits: </tspan><tspan fill="#3f3f46">..........</tspan><tspan fill="#e4e4e7"> 2,432</tspan><tspan fill="#27272a"> | </tspan><tspan fill="#d4d4d8">. Followers: </tspan><tspan fill="#3f3f46">............</tspan><tspan fill="#e4e4e7"> 4</tspan></text>
   
     </g>
   
@@ -238,20 +238,20 @@
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
-    <rect x="24" y="52" width="190.95652173913044" height="8" fill="#563d7c" rx="2" /><rect x="214.95652173913044" y="52" width="127.30434782608695" height="8" fill="#f1e05a" rx="2" /><rect x="342.2608695652174" y="52" width="84.8695652173913" height="8" fill="#e34c26" rx="2" /><rect x="427.1304347826087" y="52" width="63.65217391304348" height="8" fill="#ff3e00" rx="2" /><rect x="490.7826086956522" y="52" width="21.217391304347824" height="8" fill="#c5ff4a" rx="2" />
+    <rect x="24" y="52" width="183" height="8" fill="#563d7c" rx="2" /><rect x="207" y="52" width="122" height="8" fill="#f1e05a" rx="2" /><rect x="329" y="52" width="101.66666666666667" height="8" fill="#e34c26" rx="2" /><rect x="430.6666666666667" y="52" width="61" height="8" fill="#ff3e00" rx="2" /><rect x="491.6666666666667" y="52" width="20.333333333333332" height="8" fill="#c5ff4a" rx="2" />
       <g transform="translate(24, 80)">
         <circle cx="6" cy="-4" r="4" fill="#563d7c" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">CSS <tspan fill="#7a7a7a">39%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">CSS <tspan fill="#7a7a7a">38%</tspan></text>
       </g>
     
       <g transform="translate(268, 80)">
         <circle cx="6" cy="-4" r="4" fill="#f1e05a" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">26%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">25%</tspan></text>
       </g>
     
       <g transform="translate(24, 104)">
         <circle cx="6" cy="-4" r="4" fill="#e34c26" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">HTML <tspan fill="#7a7a7a">17%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">HTML <tspan fill="#7a7a7a">21%</tspan></text>
       </g>
     
       <g transform="translate(268, 104)">
